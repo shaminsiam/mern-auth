@@ -23,9 +23,18 @@ export default function Home() {
   };
 
   return (
-    <div>
-      <h2>Welcome {user?.name}</h2>
-      <button onClick={logout}>Logout</button>
+    <div className="flex min-h-screen items-center justify-center bg-page p-4 font-sans">
+      <div className="w-full max-w-sm rounded-xl bg-white p-6 text-center shadow-lg">
+        <h2 className="mb-6 text-2xl font-semibold text-gray-800">
+          Welcome {user?.name}
+        </h2>
+        <button
+          onClick={logout}
+          className="h-11 w-full rounded-md bg-brand text-sm font-medium text-white transition hover:opacity-90"
+        >
+          Logout
+        </button>
+      </div>
     </div>
   );
 }
